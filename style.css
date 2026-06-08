@@ -1,0 +1,98 @@
+* {
+    background-color: #1B244A;
+    
+}
+
+body {
+    width: 575px;
+    height: 385px;
+    text-align: center;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.main_text {
+    color: #EEEEEE;
+    text-transform: uppercase;
+    font-family: "vardana", sans-serif;
+    display: flex;
+    justify-content: space-around;
+}
+
+@font-face {
+    font-family: caltext;
+    src: url("/cursed-timer-ulil-font/CursedTimerUlil-Aznm.ttf");
+    
+}
+
+.counter {
+    font-family: "caltext", sans-serif;
+    
+    /* font-size: 120px; */
+    color: #F94F6D;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    
+}
+
+#counter1, #counter2 {
+    font-size: 120px;
+    margin: 0;
+    width: 100000px;
+}
+
+#btn11 , #btn12, #btn13, #btn21, #btn22, #btn23 {
+    
+    font-family: "caltext", sans-serif;
+    /* font-size: 25px; */
+    /* color: #9AABD8; */
+    /* +1 */
+margin-left: 7.5px;
+margin-right: 7.5px;
+width: 30px;
+height: 25.77px;
+
+font-weight: 400;
+font-size: 18px;
+line-height: 28px;
+/* or 155% */
+text-align: center;
+
+color: #9AABD8;
+
+/* Rectangle 4 */
+
+box-sizing: border-box;
+
+/* position: absolute; */
+width: 45px;
+height: 45px;
+left: 82px;
+top: 271px;
+
+border: 2px solid #9AABD8;
+border-radius: 5px;
+
+
+
+
+}
+
+.btn {
+    display: flex;
+    justify-content: space-around;
+}
+
+#counter1, #counter2 {
+    /* background-color: #080001; */
+  color: white; /* Make sure the text is readable! */
+}
+
+.btn {
+    margin-top: 30px;
+}
